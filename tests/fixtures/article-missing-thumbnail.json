@@ -1,0 +1,13 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 34567,
+        "ns": 0,
+        "title": "Text Only Place",
+        "extract": "This place has an article extract but no thumbnail or page image."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 67890,
+        "ns": 6,
+        "title": "File:Broken_Metadata.jpg",
+        "imageinfo": [
+          {
+            "thumburl": "https://upload.wikimedia.org/example-broken-thumb.jpg",
+            "thumbwidth": 1024,
+            "thumbheight": 768,
+            "url": "https://upload.wikimedia.org/example-broken-original.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Broken_Metadata.jpg",
+            "extmetadata": {}
+          }
+        ]
+      }
+    ]
+  }
+}

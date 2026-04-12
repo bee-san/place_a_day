@@ -1,0 +1,19 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 45678,
+        "ns": 0,
+        "title": "Tokyo Imperial Palace",
+        "extract": "The Tokyo Imperial Palace is the primary residence of the Emperor of Japan. It occupies the site of the old Edo Castle.",
+        "pageimage": "Tokyo_Imperial_Palace.jpg",
+        "thumbnail": {
+          "source": "https://upload.wikimedia.org/example-palace-thumb.jpg",
+          "width": 1200,
+          "height": 675
+        }
+      }
+    ]
+  }
+}

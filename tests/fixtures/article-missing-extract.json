@@ -1,0 +1,14 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 23456,
+        "ns": 0,
+        "title": "Empty Place",
+        "extract": "",
+        "pageimage": "Empty_Place.jpg"
+      }
+    ]
+  }
+}

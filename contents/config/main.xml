@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="selectionMode" type="Enum">
+      <label>Whether the widget should show the deterministic daily place, a specific catalog entry, or a scheduled rotation.</label>
+      <choices>
+        <choice name="Today"/>
+        <choice name="Specific"/>
+        <choice name="Scheduled"/>
+      </choices>
+      <default>0</default>
+    </entry>
+
+    <entry name="selectedPlaceId" type="String">
+      <label>The selected catalog entry id when the widget is configured to show a specific place.</label>
+      <default></default>
+    </entry>
+
+    <entry name="schedulePlaceIds" type="StringList">
+      <label>The ordered list of catalog entry ids used by scheduled rotation.</label>
+      <default></default>
+    </entry>
+
+    <entry name="scheduleIntervalValue" type="Int">
+      <label>The numeric interval used by scheduled rotation.</label>
+      <default>1</default>
+    </entry>
+
+    <entry name="scheduleIntervalUnit" type="Enum">
+      <label>The unit used by scheduled rotation.</label>
+      <choices>
+        <choice name="Hours"/>
+        <choice name="Days"/>
+      </choices>
+      <default>1</default>
+    </entry>
+
+    <entry name="scheduleStartIsoUtc" type="String">
+      <label>The UTC timestamp used as the start anchor for scheduled rotation.</label>
+      <default></default>
+    </entry>
+  </group>
+</kcfg>

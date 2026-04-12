@@ -1,0 +1,11 @@
+.codex
+.env
+.env.*
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+.idea/
+.vscode/

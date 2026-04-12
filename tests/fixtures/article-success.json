@@ -1,0 +1,19 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 12345,
+        "ns": 0,
+        "title": "Himeji Castle",
+        "extract": "Himeji Castle is a hilltop Japanese castle complex located in Himeji, Hyogo Prefecture. It is regarded as the finest surviving example of prototypical Japanese castle architecture.",
+        "pageimage": "Himeji_Castle_The_Keep_Towers.jpg",
+        "thumbnail": {
+          "source": "https://upload.wikimedia.org/example-himeji-thumb.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      }
+    ]
+  }
+}

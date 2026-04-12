@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "bee@example.invalid",
+                "Name": "Bee"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Shows a different Japanese place each day with Wikipedia context and Commons photo attribution",
+        "EnabledByDefault": true,
+        "Icon": "globe",
+        "Id": "dev.bee.placeaday",
+        "License": "GPL-3.0-or-later",
+        "Name": "Place a Day",
+        "Version": "0.1.0",
+        "Website": "https://skerritt.blog/my-moe-desktop-rice-2026/"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
