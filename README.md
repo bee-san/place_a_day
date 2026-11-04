@@ -1,5 +1,7 @@
 # Place a Day
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Plasma 6 desktop widget that shows a deterministic place of the day from a curated catalog of Japanese places.
 
 This project uses public Wikimedia APIs only. It does not require API keys, OAuth secrets, or other local credentials to run.
